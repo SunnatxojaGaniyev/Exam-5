@@ -1,0 +1,25 @@
+====================================== Task 6 =====================================
+
+Intermediate operatsiyalar:
+
+Misollar: filter(), map(), sorted()
+Stream qaytaradi, shuning uchun zanjir qilib yozish mumkin
+Lazy (dangasa) — chaqirilgan zahoti bajarilmaydi, faqat "reja" sifatida saqlanadi
+Terminal operatsiya chaqirilmaguncha umuman ishga tushmaydi
+
+Terminal operatsiya:
+
+Misollar: collect(), forEach(), count(), min(), max(), sum()
+Stream qaytarmaydi — natija sifatida List, son, boolean va h.k. qaytaradi
+Stream'ni yopadi — chaqirilgandan keyin o'sha stream'dan qayta foydalanib bo'lmaydi
+Chaqirilgan zahoti barcha oldingi intermediate operatsiyalar birga ishga tushadi (eager)
+
+
+
+
+
+======================================= Task 7 ========================================
+
+Antatsiyalarni ikki xil turi 1 chisi amal bajaradigon 2chisi amal bajarmaydigon
+* 1cisiga getter setterlar
+* 2chisiga esa override va boshqalar
